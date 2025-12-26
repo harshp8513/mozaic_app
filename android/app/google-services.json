@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "436692040942",
+    "project_id": "mozaic-payments",
+    "storage_bucket": "mozaic-payments.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436692040942:android:f85eb302894df62c8387ff",
+        "android_client_info": {
+          "package_name": "com.app.mozaic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "436692040942-ag84rebh6a8es8s55i50qojnl6n1o44j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.mozaic",
+            "certificate_hash": "56bf3c52244d0f21c8dd9896ef132b1846a4b867"
+          }
+        },
+        {
+          "client_id": "436692040942-id07b9tem2k2s2vn1mpijg4enedgcg4n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMXEDQH0zDPR6jwukKbTmdGA6di34A5cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "436692040942-id07b9tem2k2s2vn1mpijg4enedgcg4n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "436692040942-i1uvor7p954qn6iuvtir6c8gbci4cnum.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.mozaic"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

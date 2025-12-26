@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/com_auth0_lock_social_*">
+    <string name="com_auth0_domain">dev-jrf8uoabtgqfdqev.us.auth0.com</string>
+</resources>

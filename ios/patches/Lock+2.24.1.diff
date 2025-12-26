@@ -1,0 +1,31 @@
+diff --git a/cocoapods-patch-20240327-63675-94gduv/Lock/Lock/i18n.swift b/Pods/Lock/Lock/i18n.swift
+index f67e57f..8859870 100644
+--- a/cocoapods-patch-20240327-63675-94gduv/Lock/Lock/i18n.swift
++++ b/Pods/Lock/Lock/i18n.swift
+@@ -26,9 +26,23 @@ private let tableName = "Lock"
+ 
+ extension String {
+     func i18n(key: String, comment: String) -> String {
+-        let bundle = bundleForLock()
+-        let defaultLocalizable = NSLocalizedString(key, tableName: tableName, bundle: bundle, value: self, comment: comment)
+-        let localizable = NSLocalizedString(key, tableName: tableName, value: defaultLocalizable, comment: comment)
++        var localizable = ""
++        var bundle = bundleForLock()
++        
++        let defaults = UserDefaults.standard
++        let langCode = defaults.string(forKey: "flutter.lang") ?? "NOT FOUND"
++        if (langCode == "NOT FOUND") {
++            let defaultLocalizable = NSLocalizedString(key, tableName: tableName, bundle: bundle, value: self, comment: comment)
++            localizable = NSLocalizedString(key, tableName: tableName, value: defaultLocalizable, comment: comment)
++        } else {
++            let separateComponents = langCode.components(separatedBy: "_")
++            if let code = separateComponents.first {
++                let path = Bundle.main.path(forResource: code, ofType: "lproj")
++                bundle = Bundle(path: path!)!
++                localizable = bundle.localizedString(forKey: key, value: self, table: tableName)
++            }
++        }
++        
+         return localizable
+     }
+ }
